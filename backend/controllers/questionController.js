@@ -18,7 +18,6 @@ exports.getRandomQuestions = async (req, res) => {
     console.log('🔍 getRandomQuestions called with params:', { count, shuffleOptions });
     
     const pool = await getPool();
-    console.log('✅ Database pool connected');
     
     const result = await pool.request()
       .input('count', sql.Int, parseInt(count))
