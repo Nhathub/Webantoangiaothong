@@ -53,7 +53,7 @@ const ResetPasswordPage = () => {
     setSuccess('');
 
     try {
-      const response = await fetch('http://localhost:5000/api/auth/reset-password', {
+      const response = await fetch('http://https://invisible-opera-seq-films.trycloudflare.com/api/auth/reset-password', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

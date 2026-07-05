@@ -93,7 +93,7 @@ const AdminDashboard = () => {
   const loadQuestions = async () => {
     try {
       const token = localStorage.getItem('token');
-      const response = await fetch('http://localhost:5000/api/admin/questions', {
+      const response = await fetch('http://https://invisible-opera-seq-films.trycloudflare.com/api/admin/questions', {
         headers: {
           'Authorization': `Bearer ${token}`
         }
@@ -120,7 +120,7 @@ const AdminDashboard = () => {
   const loadUsers = async () => {
     try {
       const token = localStorage.getItem('token');
-      const response = await fetch('http://localhost:5000/api/admin/users', {
+      const response = await fetch('http://https://invisible-opera-seq-films.trycloudflare.com/api/admin/users', {
         headers: {
           'Authorization': `Bearer ${token}`
         }
@@ -240,8 +240,8 @@ const AdminDashboard = () => {
     try {
       const token = localStorage.getItem('token');
       const url = showEditModal 
-        ? `http://localhost:5000/api/admin/questions/${editingQuestion.Id}`
-        : 'http://localhost:5000/api/admin/questions';
+        ? `http://https://invisible-opera-seq-films.trycloudflare.com/api/admin/questions/${editingQuestion.Id}`
+        : 'http://https://invisible-opera-seq-films.trycloudflare.com/api/admin/questions';
       
       const method = showEditModal ? 'PUT' : 'POST';
       
@@ -296,7 +296,7 @@ const AdminDashboard = () => {
     
     try {
       const token = localStorage.getItem('token');
-      const response = await fetch(`http://localhost:5000/api/admin/questions/${questionToDelete.Id}`, {
+      const response = await fetch(`http://https://invisible-opera-seq-films.trycloudflare.com/api/admin/questions/${questionToDelete.Id}`, {
         method: 'DELETE',
         headers: {
           'Authorization': `Bearer ${token}`
@@ -356,8 +356,8 @@ const AdminDashboard = () => {
     try {
       const token = localStorage.getItem('token');
       const url = editingUser 
-        ? `http://localhost:5000/api/admin/users/${editingUser.Id || editingUser.id}`
-        : 'http://localhost:5000/api/admin/users';
+        ? `http://https://invisible-opera-seq-films.trycloudflare.com/api/admin/users/${editingUser.Id || editingUser.id}`
+        : 'http://https://invisible-opera-seq-films.trycloudflare.com/api/admin/users';
       
       const method = editingUser ? 'PUT' : 'POST';
       
@@ -410,7 +410,7 @@ const AdminDashboard = () => {
     
     try {
       const token = localStorage.getItem('token');
-      const response = await fetch(`http://localhost:5000/api/admin/users/${id}`, {
+      const response = await fetch(`http://https://invisible-opera-seq-films.trycloudflare.com/api/admin/users/${id}`, {
         method: 'DELETE',
         headers: {
           'Authorization': `Bearer ${token}`

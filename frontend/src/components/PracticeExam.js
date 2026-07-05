@@ -23,7 +23,7 @@ const PracticeExam = () => {
     const fetchQuestions = async () => {
       try {
         // Lấy 25 câu hỏi random với random đáp án
-        const response = await fetch('http://localhost:5000/api/questions/random?count=25&shuffleOptions=true');
+        const response = await fetch('http://https://invisible-opera-seq-films.trycloudflare.com/api/questions/random?count=25&shuffleOptions=true');
         if (!response.ok) {
           throw new Error(`HTTP error! status: ${response.status}`);
         }

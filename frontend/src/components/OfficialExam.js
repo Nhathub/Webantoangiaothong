@@ -39,7 +39,7 @@ const OfficialExam = () => {
     const fetchQuestions = async () => {
       try {
         // Sử dụng API mới cho thi thật - 20 câu hỏi với random đáp án
-        const res = await fetch('http://localhost:5000/api/questions/official');
+        const res = await fetch('http://https://invisible-opera-seq-films.trycloudflare.com/api/questions/official');
         const data = await res.json();
         console.log('Loaded official exam questions:', data ? data.length : 0);
         setQuestions(data || []);

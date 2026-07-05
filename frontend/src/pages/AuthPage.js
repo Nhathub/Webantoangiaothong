@@ -55,7 +55,7 @@ const AuthPage = () => {
             return;
           }
 
-          const response = await fetch('http://localhost:5000/api/auth/reset-password', {
+          const response = await fetch('http://https://invisible-opera-seq-films.trycloudflare.com/api/auth/reset-password', {
             method: 'POST',
             headers: {
               'Content-Type': 'application/json',
@@ -94,7 +94,7 @@ const AuthPage = () => {
         }
 
         // Handle forgot password verification
-        const response = await fetch('http://localhost:5000/api/auth/forgot-password', {
+        const response = await fetch('http://https://invisible-opera-seq-films.trycloudflare.com/api/auth/forgot-password', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -125,7 +125,7 @@ const AuthPage = () => {
       }
 
       const endpoint = isSignUp ? '/api/auth/register' : '/api/auth/login';
-      const response = await fetch(`http://localhost:5000${endpoint}`, {
+      const response = await fetch(`http://https://invisible-opera-seq-films.trycloudflare.com${endpoint}`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
